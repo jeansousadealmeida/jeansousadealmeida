@@ -1,30 +1,20 @@
-# 👤 Jean Sousa de Almeida
+# Jean Sousa de Almeida
 
-Hello! I'm a computer science student focused on creating systems solutions and learning new technologies.
+Computer Science student focused on backend development with Java and Spring Boot. I work with security systems and network infrastructure at Grupo SEG, and I build web projects as a freelancer.
 
----
+## Tech Stack
 
-## 💻 Technologies & Tools
+- **Backend:** Java, Spring Boot, Python
+- **Databases:** PostgreSQL, MySQL
+- **Frontend:** HTML, CSS, JavaScript
+- **Tools:** Git, GitHub
+- **Learning:** AWS
 
-- **Languages:** Java / Python / JavaScript
+## Projects
 
-- **Databases:** PostgreSQL & MySQL
+- [**Helpdesk API**](https://github.com/jeansousadealmeida/helpdesk-api): REST API for support ticket management (Java, Spring Boot, PostgreSQL)
 
-- **Cloud / Infrastructure:** AWS
+## Contact
 
-- **Version Control:** Git / GitHub
-
----
-
-## 🚀 Areas of Interest
-
-- Data science
-- Software development
-
----
-
-## 🔗 Contact
-
-- **LinkedIn:** [Jean Sousa](https://www.linkedin.com/in/jeansousadealmeida/)
-
-- **Portfolio:** [Jean Dev](https://yourwebsite.com)
+- [LinkedIn](https://www.linkedin.com/in/jeansousadealmeida/)
+- [Portfolio](https://yourwebsite.com)
